@@ -8,9 +8,9 @@
     </TypeIdentifier>
   </Class>
   <Class Name="BLL.Bitacora_BLL">
-    <Position X="2.25" Y="0.5" Width="1.5" />
+    <Position X="2.25" Y="0.5" Width="2" />
     <TypeIdentifier>
-      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <HashCode>gAAAAAAAAAAgAAAEAAAAAQAAAAAAAAAAAAAAAAAAAAA=</HashCode>
       <FileName>Bitacora_BLL.cs</FileName>
     </TypeIdentifier>
   </Class>

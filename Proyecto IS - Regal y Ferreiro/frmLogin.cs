@@ -43,7 +43,7 @@ namespace Proyecto_IS___Regal_y_Ferreiro
                 {
                     if (usuario_BLL.Logueo(usuario) == true)
                     {
-                        this.Hide();
+                        // this.Hide();
                         frmMenu frmMenu = new frmMenu();
                         frmMenu.usuario_logueado = usuario;
                         frmMenu.Show();
