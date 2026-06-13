@@ -16,7 +16,7 @@ namespace BLL
 
         public bool Logueo(Usuario usuario)
         {
-            if (SessionManager.GetInstance != null)
+            if (SessionManager.GetInstance() == null)
             {
                 DialogResult result = MessageBox.Show(
                   "Ya hay una sesión iniciada",
@@ -26,23 +26,25 @@ namespace BLL
                 );
                 return false;
             }
-            
-            Usuario usuarioValidado = mapper.ObtenerUsuarioPorCredenciales(usuario);
-            
-            if (usuarioValidado == null)
-            {
-                DialogResult result = MessageBox.Show(
-                  "Credenciales incorrectas",
-                  " ",
-                  MessageBoxButtons.OK,
-                  MessageBoxIcon.Error
-                ); 
-                return false;
-            }
             else
             {
-                SessionManager.Login(usuarioValidado);
-                return true;
+                Usuario usuarioValidado = mapper.ObtenerUsuarioPorCredenciales(usuario);
+
+                if (usuarioValidado == null)
+                {
+                    DialogResult result = MessageBox.Show(
+                      "Credenciales incorrectas",
+                      " ",
+                      MessageBoxButtons.OK,
+                      MessageBoxIcon.Error
+                    );
+
+                    return false;
+                }
+                else
+                {
+                    return true;
+                }
             }
         }
     }

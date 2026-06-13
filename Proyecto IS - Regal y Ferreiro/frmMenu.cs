@@ -51,7 +51,7 @@ namespace Proyecto_IS___Regal_y_Ferreiro
                 if (result == DialogResult.Yes)
                 {
                     _confirmedExit = true;
-                    SessionManager.Logout();
+                    SessionManager.LogOut();
                     bitacora.Registrar_Operacion(usuario_logueado, 1);
                     Application.Exit();
                 }

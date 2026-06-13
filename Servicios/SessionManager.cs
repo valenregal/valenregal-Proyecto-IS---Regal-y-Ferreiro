@@ -8,59 +8,38 @@ namespace Servicios
 {
     public class SessionManager
     {
-        private static object _LOCK = new object();
+        private SessionManager() { }
         private static SessionManager _session;
 
-        public Usuario Usuario { get; set; }
-        public DateTime FechaInicio { get; set; }
-
-        public static SessionManager GetInstance
+        public static SessionManager GetInstance ()
         {
-            get
+
+            if (_session == null)
             {
+                _session = new SessionManager();
+
                 return _session;
             }
-        }
-
-        public static Usuario UsuarioActual
-        {
-            get
+            else
             {
-                return GetInstance?.Usuario;
+                return null;
             }
         }
 
-        public static void Login(Usuario usuario)
+
+        public static void LogOut()
         {
-            lock (_LOCK)
+
+            if (_session != null)
             {
-                if (_session == null)
-                {
-                    _session = new SessionManager();
-                    _session.Usuario = usuario;
-                    _session.FechaInicio = DateTime.Now;
-                }
-                else
-                {
-                    throw new Exception("Sesión ya iniciada");
-                }
+                _session = null;
             }
+            else
+            {
+                throw new Exception("Sesión no iniciada");
+            }
+      
         }
 
-        public static void Logout()
-        {
-            lock (_LOCK)
-            {
-                if (_session != null)
-                {
-                    _session = null;
-                }
-                else
-                {
-                    throw new Exception("Sesión no iniciada");
-                }
-            }
-        }
-        private SessionManager() { }
     }
 }
