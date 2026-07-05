@@ -32,6 +32,8 @@ namespace BE
 			set { password = value; }
 		}
 
+        public List<Componente> Asignados { get; set; } = new List<Componente>();
+
         public override string ToString()
         {
 			return nombre;

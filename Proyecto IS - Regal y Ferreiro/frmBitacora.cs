@@ -12,7 +12,7 @@ using System.Windows.Forms;
 
 namespace Proyecto_IS___Regal_y_Ferreiro
 {
-    public partial class frmBitacora : Form
+    public partial class frmBitacora : BaseForm
     {
         public Usuario usuario_logueado;
         Bitacora_BLL BLL_bitacora = new Bitacora_BLL();

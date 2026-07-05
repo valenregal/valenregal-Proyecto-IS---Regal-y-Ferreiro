@@ -3,29 +3,106 @@
   <Class Name="BE.Usuario">
     <Position X="0.5" Y="0.5" Width="1.5" />
     <TypeIdentifier>
-      <HashCode>AAAAAAAAAAAAgACAAAAAgAAAAAAAAAACAAAAAgAAAgA=</HashCode>
+      <HashCode>AAAAAAAAAAAAgACEAAAAgAAAAAQAAAACAAAAAgAAAgA=</HashCode>
       <FileName>Usuario.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="BE.Bitacora">
-    <Position X="2.25" Y="0.5" Width="1.5" />
-    <TypeIdentifier>
-      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
-      <FileName>Bitacora.cs</FileName>
-    </TypeIdentifier>
-  </Class>
   <Class Name="BE.Operacion">
-    <Position X="6" Y="0.5" Width="1.75" />
+    <Position X="10" Y="0.5" Width="2.25" />
     <TypeIdentifier>
       <HashCode>AAAAAAAgCACAAAACgAAAAgAAAAQAAAQAAAAEAAAAAAA=</HashCode>
       <FileName>Operacion.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Enum Name="BE.TiposDeOperacion">
-    <Position X="4" Y="0.5" Width="1.75" />
+  <Class Name="BE.Producto">
+    <Position X="2.75" Y="4" Width="2.25" />
     <TypeIdentifier>
-      <HashCode>AAAgAAAAAAAAAAAAAAAAAAAAAAgAAAAAIAAAAAAAAAA=</HashCode>
+      <HashCode>CAAAAABAAAAAAAABAAAASAAQAEAAUAAAgAEAAgAAACA=</HashCode>
+      <FileName>Producto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BE.Stock">
+    <Position X="0.5" Y="4" Width="2" />
+    <TypeIdentifier>
+      <HashCode>IAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Stock.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BE.UsuarioRow">
+    <Position X="2.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAABAAAAAAAAAAAAAAAACAQAAAAACAAA=</HashCode>
+      <FileName>UsuarioRow.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BE.Familia">
+    <Position X="15.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAQAAAIAAAAAAAAAgAAAAAAAAAAAAAgAEAAAAA=</HashCode>
+      <FileName>Familia.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BE.Componente">
+    <Position X="17" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAQAIAIAACAAAEAggABAIAAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>Componente.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BE.Patente">
+    <Position X="18.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAQAAAIAAAAAAAAAgAAAAAAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>Patente.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BE.Idioma">
+    <Position X="8" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAQAAAAAAAAACEAAAAgAAAAAAAAAAAAAAAAABAAEA=</HashCode>
+      <FileName>Idioma.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BE.Traduccion">
+    <Position X="12.5" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAABAABAAQAAQAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Traduccion.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BE.Etiqueta">
+    <Position X="10" Y="4" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAwAAAAAAAAAAAAAAAgAAAAEAAAAAAAAA=</HashCode>
+      <FileName>Etiqueta.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BE.Verificador">
+    <Position X="4" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAQAAAAAAAAA=</HashCode>
+      <FileName>Verificador.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BE.Bitacora">
+    <Position X="7.75" Y="0.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAABAAAAAAAAAAEAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Bitacora.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Enum Name="BE.TiposDeOperacion">
+    <Position X="12.5" Y="0.5" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAgAEAAIAAAAAAAAAAAAEgABAAAMAAEAAAAAAg=</HashCode>
       <FileName>TiposDeOperacion.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="BE.TipoDeModificacion">
+    <Position X="5.25" Y="4" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAABAAAAAAAAAAAAAAAQAAAABAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TipoDeModificacion.cs</FileName>
     </TypeIdentifier>
   </Enum>
   <Font Name="Segoe UI" Size="9" />

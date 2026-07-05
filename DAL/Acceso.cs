@@ -26,7 +26,7 @@ namespace DAL
             conexion.ConnectionString = "Integrated Security=SSPI;" +
                 "Persist Security Info=False;" +
                 "Initial Catalog=Proyecto IS - Regal y Ferreiro;" +
-                "Data Source=DESKTOP-OK36ILG\\SQLEXPRESS";
+                "Data Source=DESKTOP-HF1EALD\\SQLEXPRESS";
             conexion.Open();
         }
 

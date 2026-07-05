@@ -14,7 +14,7 @@ using System.Windows.Forms;
 
 namespace Proyecto_IS___Regal_y_Ferreiro
 {
-    public partial class frmLogin : Form
+    public partial class frmLogin : BaseForm
     {
 
         Bitacora_BLL bitacora = new Bitacora_BLL();
@@ -35,7 +35,7 @@ namespace Proyecto_IS___Regal_y_Ferreiro
 
                 Usuario_BLL usuario_BLL = new Usuario_BLL();
 
-                if (string.IsNullOrEmpty(TxtBox_Nombre_LogIn.Text) || string.IsNullOrEmpty(TxtBox_Contraseña_LogIn.Text))
+                if (string.IsNullOrWhiteSpace(TxtBox_Nombre_LogIn.Text) || string.IsNullOrWhiteSpace(TxtBox_Contraseña_LogIn.Text))
                 {
                     MessageBox.Show("Debe completar ambos campos para iniciar sesión");
                 }
@@ -43,7 +43,7 @@ namespace Proyecto_IS___Regal_y_Ferreiro
                 {
                     if (usuario_BLL.Logueo(usuario) == true)
                     {
-                        // this.Hide();
+                        this.Hide();
                         frmMenu frmMenu = new frmMenu();
                         frmMenu.usuario_logueado = usuario;
                         frmMenu.Show();
@@ -84,5 +84,13 @@ namespace Proyecto_IS___Regal_y_Ferreiro
                 }
             }
         }
+
+        private void frmLogin_Load(object sender, EventArgs e)
+        {
+            
+        }
+
+        
+        
     }
 }

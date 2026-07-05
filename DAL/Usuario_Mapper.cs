@@ -1,4 +1,5 @@
-﻿using System;
+﻿using BE;
+using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
@@ -45,6 +46,48 @@ namespace DAL
             {
                 return null;
             }
+        }
+
+        public DataTable ListarUsuarios()
+        {
+            acceso.AbrirConexion();
+            DataTable tabla = acceso.LeerBase("SP_ListarUsuarios");
+            acceso.CerrarConexion();
+            return tabla;
+        }
+
+        public void Actualizar_DVH(int idUsuario, string dvhHex)
+        {
+            acceso.AbrirConexion();
+            List<SqlParameter> ps = new List<SqlParameter>
+            {
+                acceso.Crear_Parametro("@ID_Usuario", idUsuario),
+                acceso.Crear_Parametro("@dvh", dvhHex ?? string.Empty)
+            };
+            acceso.EscribirBase("SP_Actualizar_DVH_Usuario", ps);
+            acceso.CerrarConexion();
+        }
+
+        public List<UsuarioRow> Listar_DV()
+        {
+            acceso.AbrirConexion();
+            DataTable tabla = acceso.LeerBase("SP_Listar_Usuarios_Basico");
+            acceso.CerrarConexion();
+
+            List<UsuarioRow> lista = new List<UsuarioRow>();
+            for (int i = 0; i < tabla.Rows.Count; i++)
+            {
+                DataRow r = tabla.Rows[i];
+                UsuarioRow u = new UsuarioRow
+                {
+                    ID_Usuario = Convert.ToInt32(r["ID_Usuario"]),
+                    Usuario_Nombre = r["usuario_nombre"].ToString(),
+                    Password = r["password"].ToString(),
+                    DVH = r.Table.Columns.Contains("dvh") && r["dvh"] != DBNull.Value ? r["dvh"].ToString() : string.Empty
+                };
+                lista.Add(u);
+            }
+            return lista;
         }
     }
 }

@@ -26,7 +26,6 @@ namespace Servicios
             }
         }
 
-
         public static void LogOut()
         {
 

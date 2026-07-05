@@ -10,15 +10,57 @@
   <Class Name="DAL.Usuario_Mapper">
     <Position X="2.25" Y="0.5" Width="2.5" />
     <TypeIdentifier>
-      <HashCode>AAAAAAAAQAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <HashCode>AAAAAABAQIAAAAQAAAAAAAAAAAAAAAIAAAAAAAAAAAA=</HashCode>
       <FileName>Usuario_Mapper.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="DAL.Bitacora_Mapper">
-    <Position X="5" Y="0.5" Width="1.5" />
+    <Position X="5" Y="0.5" Width="1.75" />
     <TypeIdentifier>
       <HashCode>AAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAgA=</HashCode>
       <FileName>Bitacora_Mapper.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DAL.Backup_Mapper">
+    <Position X="7.5" Y="0.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAIAAAAAAAAAAAAAAAAEAAAgAAAAAAAAAABAAAA=</HashCode>
+      <FileName>Backup_Mapper.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DAL.CargaIdiomas_Mapper">
+    <Position X="10" Y="0.75" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAQAAIAAAAAABAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>CargaIdiomas_Mapper.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DAL.Idioma_Mapper">
+    <Position X="12.75" Y="0.75" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAQEAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA=</HashCode>
+      <FileName>Idioma_Mapper.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DAL.Permiso_Mapper">
+    <Position X="7.5" Y="3" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AgAQAAAAQiAAQBAAAACAgAAIAAAAAAAAAAAAAABAAAA=</HashCode>
+      <FileName>Permiso_Mapper.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DAL.Stock_Mapper">
+    <Position X="10.25" Y="3.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAQAAACAAAAAAAAAAAAAAAAAAAAEAAAAAQAEA=</HashCode>
+      <FileName>Stock_Mapper.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DAL.Verificador_DAL">
+    <Position X="12.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAAAAQAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Verificador_DAL.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Font Name="Segoe UI" Size="9" />
