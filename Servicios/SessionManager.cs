@@ -10,6 +10,15 @@ namespace Servicios
     {
         private SessionManager() { }
         private static SessionManager _session;
+        public static Usuario Usuario { get; set; }
+
+        public static Usuario UsuarioActual
+        {
+            get
+            {
+                return Usuario;
+            }
+        }
 
         public static SessionManager GetInstance ()
         {
@@ -26,6 +35,12 @@ namespace Servicios
             }
         }
 
+        public static void Login(Usuario usuario)
+        {
+
+           Usuario = usuario;
+            
+        }
 
         public static void LogOut()
         {
